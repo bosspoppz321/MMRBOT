@@ -1,0 +1,5 @@
+{
+  "kill_switch": false,
+  "kill_switch_message": "ระบบถูกปิดใช้งานชั่วคราว กรุณาติดต่อผู้พัฒนา",
+  "revoked_machine_ids": []
+}
