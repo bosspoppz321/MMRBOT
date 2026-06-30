@@ -1,5 +1,6 @@
 {
   "version": "1.0.0",
-  "download_url": "https://github.com/memoriallab/memoriallab-updates/releases/latest",
-  "notes": "เวอร์ชันแรกของระบบ"
+  "installer_url": "https://github.com/bosspoppz321/MMRBOT/releases/download/v1.0.0/MemorialLabBot_Setup_v1.0.0.exe",
+  "download_url": "https://github.com/bosspoppz321/MMRBOT/releases/latest",
+  "notes": "เวอร์ชันแรก"
 }
